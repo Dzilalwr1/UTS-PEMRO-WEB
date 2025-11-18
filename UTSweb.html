@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laporan Nilai Mahasiswa</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="card">
+        <h1>Input Data</h1>
+        <div class="mb-4">
+            <label for="input-nama">Nama</label>
+            <input type="text" id="input-nama" placeholder="Masukkan Nama">
+        </div>
+        <div class="mb-4">
+            <label for="input-nim">NIM</label>
+            <input type="text" id="input-nim" placeholder="Masukkan NIM">
+        </div>
+        <div class="mb-4">
+            <label for="input-semester">Semester</label>
+            <input type="text" id="input-semester" placeholder="1-8">
+        </div>
+        <div class="mb-4">
+            <label for="Prodi">Program Studi</label>
+            <select name="Prodi" id="select-prodi">
+              <option value="PRODI" selected>- Pilih -</option>
+              <option value="infor">Teknik Informatika</option>
+              <option value="mesin">Teknik Mesin</option>
+              <option value="sipil">Teknik Sipil</option>
+              <option value="geologi">Teknik Geologi</option>
+            </select>
+        </div>
+        <div class="mb-4">
+            <label for="input-email">Email</label>
+            <input type="text" id="input-email" placeholder="Masukkan Email">
+        </div>
+        <button id="submit-btn">Kirim Data</button>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
